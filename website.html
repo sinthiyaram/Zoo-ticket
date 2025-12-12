@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zoo Ticket Booking</title>
+
+    <style>
+        /* ---------- GLOBAL ---------- */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: #f1f8f2;
+        }
+
+        a { text-decoration: none; color: #fff; }
+
+        /* ---------- HEADER ---------- */
+        header {
+            background: #2e7d32;
+            padding: 18px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: #fff;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        nav a {
+            margin: 0 15px;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        /* ---------- HERO SECTION ---------- */
+        .hero {
+            background: url('https://images.unsplash.com/photo-1508672019048-805c876b67e2') center/cover no-repeat;
+            height: 380px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+        }
+
+        .hero h2 {
+            font-size: 45px;
+            text-shadow: 0px 0px 10px #000;
+        }
+
+        /* ---------- ABOUT SECTION ---------- */
+        .about {
+            padding: 50px;
+            text-align: center;
+        }
+
+        .about h2 {
+            font-size: 30px;
+            color: #2e7d32;
+        }
+
+        .about p {
+            width: 70%;
+            margin: 0 auto;
+            font-size: 17px;
+            line-height: 1.6;
+            color: #444;
+        }
+
+        /* ---------- BOOKING FORM ---------- */
+        .booking {
+            background: #fff;
+            width: 450px;
+            margin: 40px auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 12px rgba(0,0,0,0.2);
+        }
+
+        .booking h2 {
+            text-align: center;
+            color: #2e7d32;
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin: 12px 0 5px;
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 18px;
+            padding: 12px;
+            background: #2e7d32;
+            color: #fff;
+            border: none;
+            font-size: 17px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1b5e20;
+        }
+
+        /* ---------- FOOTER ---------- */
+        footer {
+            text-align: center;
+            background: #2e7d32;
+            color: #fff;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Green Valley Zoo</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#about">About</a>
+            <a href="#booking">Book Tickets</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <div class="hero">
+        <h2>Welcome to Green Valley Zoo</h2>
+    </div>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+        <h2>About Our Zoo</h2>
+        <p>
+            Green Valley Zoo is home to over 500+ animals from around the world.  
+            Explore wildlife, enjoy family activities, and book your tickets easily through our online portal.
+        </p>
+    </section>
+
+    <!-- BOOKING FORM -->
+    <section class="booking" id="booking">
+        <h2>Book Your Tickets</h2>
+
+        <form>
+            <label>Name</label>
+            <input type="text" placeholder="Enter your full name" required>
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Visit Date</label>
+            <input type="date" required>
+
+            <label>Ticket Type</label>
+            <select required>
+                <option value="">Select</option>
+                <option>Adult - $20</option>
+                <option>Child - $10</option>
+                <option>Senior - $15</option>
+            </select>
+
+            <label>Number of Tickets</label>
+            <input type="number" min="1" value="1">
+
+            <button type="submit">Book Now</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2025 Green Valley Zoo | All Rights Reserved
+    </footer>
+
+</body>
+</html>

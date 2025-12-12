@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zoo Ticket Booking</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #e9f5e9;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            width: 420px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 12px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #2e7d32;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 15px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 15px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 20px;
+            background: #2e7d32;
+            color: #fff;
+            border: none;
+            font-size: 17px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.2s ease;
+        }
+
+        button:hover {
+            background: #1b5e20;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Zoo Ticket Booking</h2>
+        
+        <form>
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Enter your full name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label for="date">Visit Date</label>
+            <input type="date" id="date" required>
+
+            <label for="ticket">Ticket Type</label>
+            <select id="ticket" required>
+                <option value="">Select a ticket</option>
+                <option>Adult - $20</option>
+                <option>Child - $10</option>
+                <option>Senior - $15</option>
+            </select>
+
+            <label for="quantity">Number of Tickets</label>
+            <input type="number" id="quantity" min="1" max="10" value="1">
+
+            <label for="time">Preferred Time Slot</label>
+            <select id="time" required>
+                <option value="">Select a time slot</option>
+                <option>09:00 AM - 11:00 AM</option>
+                <option>11:00 AM - 01:00 PM</option>
+                <option>01:00 PM - 03:00 PM</option>
+                <option>03:00 PM - 05:00 PM</option>
+            </select>
+
+            <button type="submit">Book Ticket</button>
+        </form>
+    </div>
+
+</body>
+</html>
